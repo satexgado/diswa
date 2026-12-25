@@ -2,6 +2,28 @@
 
 Application web de **transport et de location de véhicules** (DISWA Travel), construite avec **Laravel 5.6**. Elle comprend un site public bilingue (français et anglais) pour réserver un transfert ou une location, et un espace d'administration pour les agents.
 
+## Aperçu
+
+Captures réalisées sur une base de démonstration avec des données entièrement fictives (clients, véhicules, trajets). Les photos et le contenu du site proviennent du projet d'origine.
+
+| Site public | Connexion |
+|---|---|
+| ![Accueil public](docs/screenshots/01-accueil-public.png) | ![Connexion](docs/screenshots/03-connexion.png) |
+
+| Tableau de bord | Véhicules |
+|---|---|
+| ![Tableau de bord](docs/screenshots/04-tableau-de-bord.png) | ![Véhicules](docs/screenshots/05-vehicules.png) |
+
+| Transports | Locations |
+|---|---|
+| ![Transports](docs/screenshots/08-transports.png) | ![Locations](docs/screenshots/10-locations.png) |
+
+| Clients | Bilan |
+|---|---|
+| ![Clients](docs/screenshots/12-clients.png) | ![Bilan](docs/screenshots/17-bilan.png) |
+
+Autres écrans : [accueil en anglais](docs/screenshots/02-accueil-public-en.png), [nouveau véhicule](docs/screenshots/06-vehicule-nouveau.png), [trajets](docs/screenshots/07-trajets.png), [nouveau transport](docs/screenshots/09-transport-nouveau.png), [nouvelle location](docs/screenshots/11-location-nouvelle.png), [fiche client](docs/screenshots/13-client-detail.png), [tarification](docs/screenshots/14-tarification.png), [journal](docs/screenshots/15-journal.png), [agents](docs/screenshots/16-agents.png), [lieux](docs/screenshots/18-lieux.png).
+
 ## Fonctionnalités
 
 - **Site public** : page d'accueil bilingue (`/fr`, `/en`), demandes de réservation de transport et de location.
